@@ -1,0 +1,7 @@
+ag-ui-crewai==0.1.5
+crewai==0.130.0
+onnxruntime==1.19.2
+json-repair>=0.25.0
+chromadb>=0.4.24
+overrides>=7.4.0
+tenacity>=8.2.3

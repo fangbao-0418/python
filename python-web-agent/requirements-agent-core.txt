@@ -1,0 +1,4 @@
+ag-ui-crewai==0.1.5
+ag-ui-protocol==0.1.13
+crewai==0.130.0
+onnxruntime==1.19.2
