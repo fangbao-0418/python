@@ -1,2 +1,2 @@
-"""API package."""
-from app.api import order, user, export, tasks  # noqa: F401
+"""Backward-compatible API package aliases."""
+from app.api import export, order, tasks, user  # noqa: F401

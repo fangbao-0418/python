@@ -1,12 +1,4 @@
-from fastapi import APIRouter
+"""Backward-compatible alias for order controller."""
+from app.controllers.order import router
 
-router = APIRouter()
-
-@router.get("/items/{item_id}")
-def read_item(item_id: int, q: str | None = None):
-    return {"item_id": item_id, "q": q}
-
-
-@router.post("/create")
-def create_order(item_id: int, q: str | None = None):
-    return {"item_id": item_id, "q": q}
+__all__ = ["router"]

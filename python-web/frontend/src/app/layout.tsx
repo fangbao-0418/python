@@ -2,8 +2,8 @@ import type { ReactNode } from "react";
 import "./globals.css";
 
 export const metadata = {
-  title: "Export Center",
-  description: "Async Excel export for base_info"
+  title: "Python Web Demo",
+  description: "Order transaction and async export demo",
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {

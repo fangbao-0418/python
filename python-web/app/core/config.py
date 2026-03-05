@@ -14,7 +14,7 @@ class Settings(BaseSettings):
         extra="ignore",
     )
 
-    mysql_host: str = "192.168.10.103"
+    mysql_host: str = "192.168.10.104"
     mysql_port: int = 30306
     mysql_user: str = "root"
     mysql_password: str = "root123"
@@ -27,7 +27,7 @@ class Settings(BaseSettings):
     mysql_pool_timeout: int = 30
     mysql_echo: bool = False
 
-    rabbitmq_host: str = "192.168.10.103"
+    rabbitmq_host: str = "192.168.10.104"
     rabbitmq_port: int = 31673
     rabbitmq_user: str = "admin"
     rabbitmq_password: str = "admin123"
@@ -35,7 +35,7 @@ class Settings(BaseSettings):
     rabbitmq_queue_export: str = "export_excel"
 
     celery_broker_url: str | None = None
-    celery_result_backend: str = "redis://:redis123@192.168.10.103:32679/1"
+    celery_result_backend: str = "redis://:redis123@192.168.10.104:32679/1"
     celery_result_expires: int = 86400
     celery_default_queue: str = "export"
     export_dir: str = "exports"

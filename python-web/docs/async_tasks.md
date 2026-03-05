@@ -120,7 +120,7 @@ celery -A app.celery_app worker -Q export --loglevel=info
 
 ## 8. 配置项
 - `celery_broker_url`：可选，默认使用 `rabbitmq_url`
-- `celery_result_backend`：默认 `redis://:redis123@192.168.10.103:32679/1`
+- `celery_result_backend`：默认 `redis://:redis123@192.168.10.104:32679/1`
 - `celery_result_expires`：任务结果过期秒数
 - `celery_default_queue`：默认 `export`
 - `export_dir`：导出目录，默认 `exports`
